@@ -2601,10 +2601,10 @@ babel-plugin-module-resolver@4.0.0:
     reselect "^4.0.0"
     resolve "^1.13.1"
 
-babel-plugin-react-native-web@0.12.2:
-  version "0.12.2"
-  resolved "https://registry.yarnpkg.com/babel-plugin-react-native-web/-/babel-plugin-react-native-web-0.12.2.tgz#2f36849dd9f4a41644bb8b9c02b804b4257f3443"
-  integrity sha512-bsOhSS39aCqlGxGvSAX52gZWtfu6scOaWsWcJfI8iCOQXO5N7mcLwYUvCASxlZ1IiilRUHjr1J8z7+CAlFDv+A==
+babel-plugin-react-native-web@0.22.0:
+  version "0.22.0"
+  resolved "https://registry.yarnpkg.com/babel-plugin-react-native-web/-/babel-plugin-react-native-web-0.22.0.tgz#346c2d650162822346849eb17c4bced359e78ffe"
+  integrity sha512-TWHGurS1s+ZfFa2+EQTZQPLkS25gotowj6kqdJSnCVvKnQa/2KlCvAEuR/4aRhDT3i5DDWcRRh2q/fWctPgY5Q==
 
 babel-plugin-react-transform@^3.0.0:
   version "3.0.0"
